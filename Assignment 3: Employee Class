@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+class Employee
+{
+    int employeeID;
+    string name;
+    float salary;
+
+public:
+    void getDetails()
+    {
+        cout << "Enter employee ID: ";
+        cin >> employeeID;
+
+        cin.ignore();
+
+        cout << "Enter employee name: ";
+        getline(cin, name);
+
+        cout << "Enter salary: ";
+        cin >> salary;
+    }
+
+    void displayDetails()
+    {
+        cout << "\nEmployee Details\n";
+        cout << "Employee ID: " << employeeID << endl;
+        cout << "Name: " << name << endl;
+        cout << "Salary: " << salary << endl;
+    }
+};
+
+int main()
+{
+    Employee e;
+
+    e.getDetails();
+    e.displayDetails();
+
+    return 0;
+}

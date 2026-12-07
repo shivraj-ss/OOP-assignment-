@@ -1,0 +1,42 @@
+#include <iostream>
+using namespace std;
+
+class Student
+{
+    int rollNo;
+    string name;
+    string branch;
+
+public:
+    void getDetails()
+    {
+        cout << "Enter roll number: ";
+        cin >> rollNo;
+
+        cin.ignore();
+
+        cout << "Enter student name: ";
+        getline(cin, name);
+
+        cout << "Enter branch: ";
+        getline(cin, branch);
+    }
+
+    void displayDetails()
+    {
+        cout << "\nStudent Details\n";
+        cout << "Roll Number: " << rollNo << endl;
+        cout << "Name: " << name << endl;
+        cout << "Branch: " << branch << endl;
+    }
+};
+
+int main()
+{
+    Student s;
+
+    s.getDetails();
+    s.displayDetails();
+
+    return 0;
+}
